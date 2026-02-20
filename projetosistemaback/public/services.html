@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Serviços | Synera Labs</title>
+  <link rel="stylesheet" href="../../style/services.css" />
+</head>
+<body>
+ <header id="content-herder">
+        <div class="Menu-fixed">
+            <div id="logo">
+                <h1 class="logoH1">Synera Labs</h1>
+            </div>
+            <nav id="menu">
+                <button onclick="this.querySelector('svg').classList.toggle('is-closed')"
+                class="button" id="button"> 
+
+                <svg class="burger-6 ham hamRotate ham1" viewBox="0 0 100 100">
+                    <path
+                        class="line top"
+                        d="m 30,33 h 40 c 0,0 9.044436,-0.654587 9.044436,-8.508902 0,-7.854315 -8.024349,-11.958003 -14.89975,-10.85914 -6.875401,1.098863 -13.637059,4.171617 -13.637059,16.368042 v 40"
+                    />
+                    <path class="line middle" d="m 30,50 h 40" />
+                    <path
+                        class="line bottom"
+                        d="m 30,67 h 40 c 12.796276,0 15.357889,-11.717785 15.357889,-26.851538 0,-15.133752 -4.786586,-27.274118 -16.667516,-27.274118 -11.88093,0 -18.499247,6.994427 -18.435284,17.125656 l 0.252538,40"
+                    />
+                </svg>
+
+                </button>
+                <ul class="esconder menu">
+                    <li><a href="../../index.html" class="text-menu">Home</a></li>
+                    <li><a id="menu-login" href="./login.html" class="text-menu">Login</a></li>
+                    <span class="laser"></span>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+  <div class="service-header"> 
+      <h1>Nossos Serviços</h1>
+      <p>Escolha o serviço e veja os detalhes.</p>
+    </div>
+
+  <main class="services-container">
+    <div class="service-card" onclick="abrirDetalhes('Desenvolvimento de Sistemas','Soluções completas e personalizadas para empresas de todos os portes.','2500')">
+      <h2>Desenvolvimento de Sistemas</h2>
+      <p>Soluções completas e personalizadas (web / desktop / back-end).</p>
+      <span class="price">A partir de R$ 2.500</span>
+    </div>
+
+    <div class="service-card" onclick="abrirDetalhes('Websites Profissionais','Sites modernos, responsivos e otimizados para SEO.','1200')">
+      <h2>Websites Profissionais</h2>
+      <p>Landing pages, sites institucionais e e-commerce.</p>
+      <span class="price">A partir de R$ 1.200</span>
+    </div>
+
+    <div class="service-card" onclick="abrirDetalhes('Aplicativos Mobile','Aplicativos para Android e iOS com UX otimizada.','3000')">
+      <h2>Aplicativos Mobile</h2>
+      <p>Apps nativos e híbridos com integração a APIs.</p>
+      <span class="price">A partir de R$ 3.000</span>
+    </div>
+
+    <div class="service-card" onclick="abrirDetalhes('Integração de Sistemas / API','Integrações, automações e APIs seguras.','0')">
+      <h2>Integração / APIs</h2>
+      <p>Conexões entre sistemas, microserviços e automações.</p>
+      <span class="price">Sob consulta</span>
+    </div>
+
+    <div class="service-card" onclick="abrirDetalhes('UX / UI Design','Pesquisas, wireframes e protótipos focados no usuário.','900')">
+      <h2>UX / UI Design</h2>
+      <p>Prototipagem, testes de usabilidade e design responsivo.</p>
+      <span class="price">A partir de R$ 900</span>
+    </div>
+
+    <div class="service-card" onclick="abrirDetalhes('Manutenção & Suporte','Pacotes de suporte mensal, correções e atualizações.','0')">
+      <h2>Manutenção & Suporte</h2>
+      <p>Suporte técnico, patches e melhorias contínuas.</p>
+      <span class="price">Mensalidade sob consulta</span>
+    </div>
+
+  </main>
+
+<script>
+  function abrirDetalhes(nome, descricao, preco) {
+    // Preferência: usar URL para compatibilidade entre hosts
+    const params = new URLSearchParams();
+    params.set('nome', nome);
+    params.set('descricao', descricao);
+    params.set('preco', preco);
+    // redireciona para servico.html com parâmetros de query
+    window.location.href = 'servico.html?' + params.toString();
+  }
+</script>
+</body>
+</html>

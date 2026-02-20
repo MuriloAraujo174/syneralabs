@@ -1,0 +1,35 @@
+/* Regras de responsividade limpas */
+
+@media screen and (min-width: 768px) {
+  /* em telas maiores mostrar menu completo */
+  #button { display: none; }
+  .esconder { display: block; }
+  ul li { display: inline-block; }
+  .text-menu { display: inline-block; }
+}
+
+@media screen and (max-width: 768px) {
+    .Menu-fixed {
+      position: relative;
+    }
+}
+
+@media screen and (min-width: 320px) and (max-width: 500px) {
+  #cont1 {
+      margin-top: 100vh;
+    }
+}
+
+@media screen and (max-width: 767px) {
+  /* em mobile mostrar botão hambúrguer */
+  #button { display: block; }
+  .esconder { display: none; }
+  ul li { display: block; padding: 12px 0; }
+  .container { padding: 8px; }
+}
+
+@media screen and (min-width: 1200px) {
+  /* telas grandes: centralizar conteúdo e aumentar limites */
+  .cards { max-width: 1200px; gap: 40px; }
+  .container-slid, .container-slid2 { max-width: 1000px; }
+}

@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "gitignore": "^0.7.0",
+    "multer": "^2.0.2",
+    "node": "^25.2.1",
+    "sqlite3": "^5.1.7",
+    "passport": "^0.7.0",
+    "sharp": "^0.32.4",
+    "bcryptjs": "^2.4.3",
+    "puppeteer": "^21.0.0"
+  },
+  "name": "landing-page",
+  "version": "1.0.0",
+  "description": "Bem-vindo(a) à Synera Labs, uma empresa de tecnologia especializada em desenvolvimento de sistemas web, desktop e mobile. \r Nosso objetivo é oferecer soluções sob medida que ajudem empresas e empreendedores a modernizar seus processos, aumentar a produtividade e melhorar a experiência dos usuários.",
+  "main": "apps.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node projetosistemaback/express.js",
+    "e2e": "node tools/e2e/run-e2e.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

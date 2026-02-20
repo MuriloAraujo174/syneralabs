@@ -1,0 +1,670 @@
+/* Adicionado uma config global para o css para utilização no desing da aplicação */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 
+    Trabalhar no root com variaveis globais para o css
+    Exemplo:  --primary-color: #000000;
+*/
+:root{
+ --primary-color: #D9D9D9;
+ --second-color: #009DFF;
+ --color-title: #0e2c59;
+ --logo-color: #0070B6;
+ --color-geral: #ffffff;
+ --button-color: rgb(255 255 255 / 16%);
+ --stroke-color: #000000;
+ --background-burger: #f9f9f9;
+ --footer-color: #323232;
+}
+
+/* Estilização do body */
+
+body{
+  height: 1000%;
+    font-family: "Inter", sans-serif; /*Fonte do projetor usando Inter e sans-serif*/
+    background-color: var(--primary-color);
+    color: var(--stroke-color);
+    line-height: 1.6;
+
+}
+
+#content-herder{
+    position: relative;    
+    background-color: var(--second-color);
+    width: 100%;
+    height: 400px;
+}
+
+#content-herder h1{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 24px;
+    font-weight: bolder;   
+}
+
+#content-herder #menu{
+    position: absolute;
+    top: 10px;
+    right: 0;
+    font-size: 16px;
+    font-weight: normal;   
+}
+
+.Menu-fixed {
+  width: 100%;
+  height: 30px;
+  position: fixed; 
+  z-index: 999;
+}
+
+/* Menu */
+.button {
+  background: var(--button-color);
+  border: 0;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+  opacity: 0.6;
+  scale: 0.7;
+  border-radius: 8px;
+  transition: 0.25s;
+}
+
+.button:hover {
+  opacity: 1;
+  background: var(--button-color);
+}
+
+.logoH1 {
+  color: var(--logo-color);
+}
+
+
+.burger {
+  position: relative;
+  width: 32px;
+  border: 0;
+}
+
+.burger,
+.burger::before,
+.burger::after {
+  display: block;
+  border-radius: 2px;
+  height: 2px;
+  background: var(--background-burger);
+  transition: 0.3s;
+}
+
+.burger::before,
+.burger::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+
+.burger::before {
+  top: -8px;
+}
+
+.burger::after {
+  top: 8px;
+}
+
+.ham {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 400ms;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  transform: scaleY(0.8) scaleX(1.2);
+}
+
+.burger-6.is-closed.hamRotate {
+  transform: rotate(45deg) scale(1.2);
+}
+
+.line {
+  fill: none;
+  transition: 0.4s;
+  stroke: var(--stroke-color);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.ham1 .top {
+  stroke-dasharray: 40 139;
+}
+.ham1 .bottom {
+  stroke-dasharray: 40 180;
+}
+.burger-6.is-closed.ham1 .top {
+  stroke-dashoffset: -98px;
+}
+.burger-6.is-closed.ham1 .bottom {
+  stroke-dashoffset: -138px;
+}
+
+/* Texto do menu */
+
+ul li{ 
+  list-style: none;
+  display: inline-block;
+  padding-right: 15px;
+}
+
+ul li a {
+    direction: rtl;
+    text-decoration: none;
+    color: var(--color-geral);
+    
+}
+
+#menu {
+  display: block;
+}
+
+#button {
+  display: none;
+}
+
+.esconder{
+    display: block;
+}
+
+.mostra {
+    display: block;
+}
+
+.text-menu {
+  color: var(--stroke-color);
+}
+
+.laser {
+  position: absolute;
+  bottom: 0;
+  height: 4px;
+  width: 0;
+  background: var(--logo-color);
+  box-shadow: 0 0 10px var(--logo-color), 0 0 20px var(--logo-color);
+  transition: 0.25s ease;
+}
+
+/* H2 com titulo do herder */
+
+h2 {
+  padding-top: 150px;
+  text-align: center;
+  color: var(--color-title);
+  font-size: 32px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;
+  
+}
+
+/* Cads com as fotos e informações do Dev */
+
+.cards {
+  width: 100%;
+  max-width: 900px;         
+  margin: 0 auto;           
+  display: flex;
+  justify-content: center;  
+  align-items: flex-start;
+  flex-wrap: wrap;          
+  gap: 30px;                
+  padding: 60px 0px ;          
+  position: relative;
+}
+
+.card1,
+.card3 {
+  margin: 0;                /* remove margens manuais */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.foto {
+  height: 139px;
+}
+
+/* Create cards */
+
+.nomeMurilo{
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.tipoDevMurilo{
+  text-align: center;
+}
+
+.info1 {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+  10px 8px 20px rgba(92, 92, 92, 0.4),
+  5px 4px 15px rgba(92, 92, 92, 0.3),
+  2px 2px 8px rgba(92, 92, 92, 0.2);
+}
+
+.tecInformadas {
+  display: inline-block;
+  width: 21px;
+  height: 23px;
+}
+
+.tec {
+  display: inline-block;
+  padding-left: 10px;
+  padding-top: 5px;
+  margin-top: 10px;
+}
+
+.info2 {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border: 1px solid #000;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+  10px 8px 20px rgba(92, 92, 92, 0.4),
+  5px 4px 15px rgba(92, 92, 92, 0.3),
+  2px 2px 8px rgba(92, 92, 92, 0.2);
+}
+
+.nomeJulio {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.tipoDevJulio {
+  text-align: center;
+}
+
+.sobre {
+  margin-top: 50px;
+}
+
+/* local das sections do site */
+
+section {
+  position: relative;
+}
+
+.sobre-txt {
+  width: 90%;
+  text-align: center;
+  padding: 0 20px;
+  margin: auto;
+  margin-bottom: 20px;
+  color: var(--stroke-color);
+}
+
+.tecUsadas {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.carrossel {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.container-slid {
+  overflow: hidden;
+  width: 100%;
+  max-width: 700px;
+  margin: 70px 60px;
+  padding: 0 20px;
+}
+
+.slides {
+  display: flex;
+  gap: 40px;
+  transition: transform 0.4s ease;
+}
+
+.img-cads {
+  width: 140px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.icon-tec {
+  width: 100px;
+}
+
+/* BOTÕES LATERAIS */
+.prev-btn,
+.next-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 5px;
+  z-index: 10;
+}
+
+.prev-btn {
+  left: 0;
+}
+
+.next-btn {
+  right: 0;
+}
+
+.project {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.container-slid2 {
+  overflow: hidden;
+  width: 100%;
+  height: 400px;
+  max-width: 700px;
+  margin: 70px 50px;
+  padding: 0 20px;
+}
+
+.slides2 {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.cards-projects {
+  width: 230px;
+  height: 230px;
+  margin-top: 30px;
+  padding: 30px;
+  background: #fff;
+  box-shadow:
+    0px 10px 20px rgba(0,0,0,0.10),
+    10px 20px 30px rgba(0,0,0,0.12),
+    20px 30px 40px rgba(0,0,0,0.14),
+    30px 40px 50px rgba(0,0,0,0.15);
+}
+
+.titleProject {
+  padding-bottom: 5px;
+}
+
+.steckused {
+  padding-bottom: 8px;
+}
+
+.container-footer {
+  width: 100%;
+  height: 100%;
+  background-color: var(--footer-color);
+  color: var(--color-geral);
+}
+
+.column {
+  display: block;
+}
+
+.columns {
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+}
+
+.fot-links {
+  color: var(--color-geral);
+  text-decoration: none;
+  padding: 15px 0px 15px, 0px;
+}
+
+.contato {
+  position: relative;
+  padding-left: 30px;
+  display: block;
+  margin-top: 10px;
+}
+
+.contato::before {
+  content: " ";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  background-size: cover;
+}
+
+.contato:nth-of-type(1)::before {
+  background-image: url(../img/icon-whatsapp.svg);
+}
+
+.contato:nth-of-type(2)::before {
+  background-image: url(../img/icon-email.svg);
+}
+
+.instagram {
+  position: relative;
+  display: block;
+  padding-left: 30px;
+}
+
+.instagram::before {
+  content: " ";
+  background-image: url(../img/icon-instagram.svg);
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  background-size: cover;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .slides {
+    gap: 10px;
+  }
+
+  /* Ajustes do menu para telas pequenas */
+  #menu {
+    height: auto;
+  }
+
+  #button {
+    display: block;
+  }
+
+  ul li{ 
+    list-style: none;
+    display: block;
+    padding-right: 0;
+  }
+
+  .esconder{
+    display: none;
+    height: auto;
+    background-color: var(--primary-color);
+    padding: 30px;
+    position: absolute;
+    top: 60px;
+    right: 16px;
+    left: 16px;
+    border-radius: 8px;
+    z-index: 200;
+  }
+
+  .mostra {
+    display: block;
+  }
+
+  .laser {
+    display: none;
+  }
+
+  .img-cads {
+    width: 100%;
+  }
+
+  .icon-tec {
+    width: 80px;
+  }
+
+  .container-slid2 {
+    padding: 0 70px;  
+  }
+
+  .slides2 {
+    gap: 10px;
+  }
+
+  .cards-projects {
+    width: 100%;        
+    flex-shrink: 0;
+    text-align: center;
+  }
+
+  .columns {
+    display: block;
+    width: 50%;
+    margin: auto;
+  }
+
+  .titles-footer {
+    padding: 15px 0px 15px 0px;
+  }
+
+  .container-slid2 {
+    
+  margin: 70px auto;
+}
+
+.container-slid {
+  
+  margin: 70px auto;
+}
+}
+
+/* Dropdown do menu de usuário */
+.menu-user-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.menu-user-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.menu-user-btn:hover {
+  transform: scale(1.1);
+}
+
+.menu-user-btn img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.menu-user-dropdown.open .menu-user-btn img {
+  border: 2px solid var(--second-color);
+}
+
+.menu-user-header {
+  display: none !important;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.menu-user-header div:first-child {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.menu-user-header div:last-child {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.menu-user-options {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  list-style: none;
+  background: white;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  min-width: 200px;
+  margin-top: 8px;
+  padding: 0;
+  display: none !important;
+  z-index: 1000;
+}
+
+.menu-user-dropdown.open .menu-user-options {
+  display: block !important;
+}
+
+.menu-user-dropdown.open .menu-user-header {
+  display: flex !important;
+}
+
+.menu-user-option {
+  display: block;
+  padding: 12px 16px;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.menu-user-option:last-child {
+  border-bottom: none;
+}
+
+.menu-user-option:hover {
+  background-color: #f5f5f5;
+  color: var(--second-color);
+}
+
+.logout-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: inherit;
+}
+
+.logout-link svg {
+  width: 16px;
+  height: 16px;
+}
